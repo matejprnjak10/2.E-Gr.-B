@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body, html{
+    font-family: "Poppins", sans-serif;
+    background: #2b2c2c;
+    background-color: #2b2c2c;
+    color: #fff;
+}
+/* Global */
+.flex{
+    display:"flex";
+    justify-content: space-between;
+}
+.max-width{
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+}
+a{
+    color: #fff;
+    text-decoration: none;
+}
